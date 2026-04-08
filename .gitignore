@@ -1,0 +1,12 @@
+/*
+!memory/
+!SOUL.md
+!USER.md
+!memory/MEMORY.md
+!.gitignore
+cache.json
+__pycache__/
+*.pyc
+.env
+config.json
+iocs.txt
